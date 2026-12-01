@@ -1,5 +1,10 @@
 /* Här skrivs all din CSS */
 
+body {
+    background-color: rgb(15, 13, 24);
+    color: rgb(149, 145, 145);
+}
+
 .container {
     /* Layout */
         display: grid;
@@ -12,12 +17,15 @@
         "sc1"
         "sc2"
         "ft";
+        
 }
 
-
+body {
+    margin: 0;
+}
 header {
     grid-area: head;
-    background-color: rgb(103, 71, 71);
+    background-color: rgb(34, 29, 50);
     
      /* Layout */
      display: grid;
@@ -28,17 +36,17 @@ header {
 
 nav {
     grid-area: nav;
-    background-color: rgb(255, 0, 0);
+    background-color: rgb(34, 29, 50);
+
 }
 
 article {
     grid-area: art;
-    background-color: rgb(103, 71, 71);
+    background-color: rgb(34, 29, 50);
 }
 
 .sec1 {
     grid-area: sc1;
-    background-color: rgb(103, 71, 71);
 
     display: grid; 
     grid-template-columns: 70% 30%;
@@ -49,27 +57,36 @@ article {
 
 .key1{
     grid-area: key1;
-    background-color: rgb(90, 139, 93);
-    margin: 20px 0px 15px 12px;
+    margin: 20px 0px 15px 15px;
+
+   background-image: url(../img/keys.png);
+   background-size: cover;
+   background-repeat: no-repeat;
+
 }
 
 .text1{
     grid-area: text1;
-    background-color: rgb(127, 121, 12);
-    margin: 20px 12px 15px 0px;
+    background-color: rgb(91, 67, 170);
+    margin: 20px 15px 15px 0px;
+    padding: 1rem;
 }
 
 
 .key2{
     grid-area: key2;
-    background-color: rgb(90, 139, 93);
-    margin: 5px 0px 20px 12px;
+    margin: 5px 0px 20px 15px;
+
+background-image: url(../img/keys.png);
+   background-size: cover;
+   background-repeat: no-repeat;
 }
 
 .text2{
     grid-area: text2;
-    background-color: rgb(127, 121, 12);
-    margin: 5px 12px 20px 0px;
+    background-color: rgb(91, 67, 170);
+    margin: 5px 15px 20px 0px;
+    padding: 1rem;
 }
 
 .sec2 {
