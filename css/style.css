@@ -10,14 +10,13 @@ body {
         display: grid;
         column-gap: 10px;
         row-gap: 10px;
-        grid-template-rows: 10vh 60vh 90vh 40vh 10vh;
+        grid-template-rows: 12vh 60vh 90vh 40vh 10vh;
         grid-template-areas: 
         "head"
         "art"
         "sc1"
         "sc2"
-        "ft";
-        
+        "ft";     
 }
 
 body {
@@ -26,6 +25,7 @@ body {
 header {
     grid-area: head;
     background-color: rgb(34, 29, 50);
+    padding: 5px 15px;
     
      /* Layout */
      display: grid;
@@ -34,15 +34,37 @@ header {
      "head nav";
 }
 
+header a {
+
+}   
+
 nav {
     grid-area: nav;
-    background-color: rgb(34, 29, 50);
+    background-color:  rgb(34, 29, 50);
+    padding: 5px 7px;
 
+        /* Layout */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 article {
     grid-area: art;
     background-color: rgb(34, 29, 50);
+    background-image: url(../img/EyeCatcher.png);
+    height: 100%;
+    padding: 10px;
+
+    /* Font */
+    font-size: 250%;
+    letter-spacing: 3px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgb(255, 255, 255);
+}
+
+article img {
+    height: 100%; 
 }
 
 .sec1 {
@@ -57,7 +79,7 @@ article {
 
 .key1{
     grid-area: key1;
-    margin: 20px 0px 15px 15px;
+    margin: 32px 0px 34px 20px;
 
    background-image: url(../img/keys.png);
    background-size: cover;
@@ -68,24 +90,24 @@ article {
 .text1{
     grid-area: text1;
     background-color: rgb(91, 67, 170);
-    margin: 20px 15px 15px 0px;
+    margin: 30px 15px 30px 0px;
     padding: 1rem;
 }
 
 
 .key2{
     grid-area: key2;
-    margin: 5px 0px 20px 15px;
+    margin: 12px 0px 24px 20px;
 
-background-image: url(../img/keys.png);
-   background-size: cover;
-   background-repeat: no-repeat;
+    background-image: url(../img/keys.png);
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .text2{
     grid-area: text2;
     background-color: rgb(91, 67, 170);
-    margin: 5px 15px 20px 0px;
+    margin: 10px 15px 20px 0px;
     padding: 1rem;
 }
 
