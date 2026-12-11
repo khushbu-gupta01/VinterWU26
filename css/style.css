@@ -2,15 +2,20 @@
 
 body {
     background-color: rgb(15, 13, 24);
-    color: rgb(149, 145, 145);
+    color:  rgb(180, 178, 183);
+    margin: 0;
 }
+
+a:hover {
+    cursor: pointer;
+ }
 
 .container {
     /* Layout */
         display: grid;
         column-gap: 10px;
         row-gap: 10px;
-        grid-template-rows: 12vh 60vh 90vh 40vh 10vh;
+        grid-template-rows: 12vh 60vh 90vh 60vh 20vh;
         grid-template-areas: 
         "head"
         "art"
@@ -19,9 +24,7 @@ body {
         "ft";     
 }
 
-body {
-    margin: 0;
-}
+
 header {
     grid-area: head;
     background-color: rgb(34, 29, 50);
@@ -33,10 +36,6 @@ header {
      grid-template-areas: 
      "head nav";
 }
-
-header a {
-
-}   
 
 nav {
     grid-area: nav;
@@ -60,11 +59,24 @@ article {
     font-size: 250%;
     letter-spacing: 3px;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    background-color: rgb(255, 255, 255);
+    color: rgb(204, 203, 207);
 }
 
 article img {
     height: 100%; 
+}
+
+article h1 {
+    margin: 2.7rem 0 10px 0;
+}
+article a {
+    font-size: 110%;
+    text-decoration: none;
+    color: rgb(91, 67, 170);
+}
+
+article a:hover {
+    color: rgb(143, 109, 253);
 }
 
 .sec1 {
@@ -90,7 +102,7 @@ article img {
 .text1{
     grid-area: text1;
     background-color: rgb(91, 67, 170);
-    margin: 30px 15px 30px 0px;
+    margin: 30px 15px 1rem 0px;
     padding: 1rem;
 }
 
@@ -113,10 +125,86 @@ article img {
 
 .sec2 {
     grid-area: sc2;
-    background-color: rgba(91, 67, 170, 1);
+
+    /* Layout */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0px 2rem;
+}
+
+.card {
+    background: rgb(222, 209, 212);
+    height: 95%;
+    width: 250px;
+    margin: 10px;
+    padding: 2px;
+    border-radius: 1rem;
+    color: rgb(35, 23, 69);
+
+    /* Layout */
+    display: flex;
+    flex-direction: column;
+    justify-content: space space-around;
+}
+
+.card h2{
+    margin: 10px 0 0 5px;
+}
+.card p{
+    padding: 0 10px; 
+}
+
+.card a{
+   background-color: rgb(35, 23, 69);
+   color: white;
+   padding: 15px 20px;
+   display: block;
+   text-align: center;
+   margin: 20px 50px;
+   text-decoration: none;
+}
+
+.card-image {
+    height: 200px;
+    background-size: cover;
+    border-radius: 1rem 1rem 0 0;
+}
+
+.card:hover {
+    background-color: rgb(64, 49, 105);
+    color: rgb(222, 209, 212);
+    transition: all 0.5s ease;
+    transform: scale(1.03);
+}
+
+.card:hover a {
+    background-color: rgb(222, 209, 212);
+    color: rgb(35, 23, 69);
+    transition: all 0.7s ease;
+}
+
+.mouse-1 {
+    background-image: url(../img/Mouse1.png);
+}
+
+.mouse-2 {
+    background-image: url(../img/Mouse1.png);
+}
+
+.mouse-3 {
+    background-image: url(../img/Mouse1.png);
+}
+
+.mouse-4 {
+    background-image: url(../img/Mouse1.png);
 }
 
 footer {
     grid-area: ft;
-    background-color: rgb(103, 71, 71);
+    background-color: rgb(34, 29, 50);
+
+    display: flex;
+    justify-content: space-around;
 }
+
