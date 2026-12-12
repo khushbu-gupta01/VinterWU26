@@ -2,7 +2,7 @@
 
 body {
     background-color: rgb(15, 13, 24);
-    color:  rgb(180, 178, 183);
+    color: rgb(180, 178, 183);
     margin: 0;
 }
 
@@ -10,22 +10,26 @@ a:hover {
     cursor: pointer;
  }
 
+
+/* Sida 1 */
+
 .container {
     /* Layout */
         display: grid;
         column-gap: 10px;
         row-gap: 10px;
-        grid-template-rows: 12vh 60vh 90vh 60vh 20vh;
+        grid-template-rows: 12vh 60vh 90vh 130vh 22vh;
         grid-template-areas: 
-        "head"
-        "art"
-        "sc1"
-        "sc2"
-        "ft";     
+        "head head"
+        "article article"
+        "sc1 sc1"
+        "sc2 sc2"
+        "foot foot";     
 }
 
+/* Sida 1 ^^*/
 
-header {
+.top {
     grid-area: head;
     background-color: rgb(34, 29, 50);
     padding: 5px 15px;
@@ -34,10 +38,10 @@ header {
      display: grid;
      grid-template-columns: 67% 33%;
      grid-template-areas: 
-     "head nav";
+     ". nav";
 }
 
-nav {
+.navigation {
     grid-area: nav;
     background-color:  rgb(34, 29, 50);
     padding: 5px 7px;
@@ -48,12 +52,10 @@ nav {
     align-items: center;
 }
 
-article {
-    grid-area: art;
+.mainChar {
+    grid-area: article;
     background-color: rgb(34, 29, 50);
     background-image: url(../img/EyeCatcher.png);
-    height: 100%;
-    padding: 10px;
 
     /* Font */
     font-size: 250%;
@@ -62,21 +64,21 @@ article {
     color: rgb(204, 203, 207);
 }
 
-article img {
+.mainChar img {
     height: 100%; 
 }
 
-article h1 {
+.mainChar h1 {
     margin: 2.7rem 0 10px 0;
 }
-article a {
+.mainChar a {
     font-size: 110%;
     text-decoration: none;
     color: rgb(91, 67, 170);
 }
 
-article a:hover {
-    color: rgb(143, 109, 253);
+.mainChar a:hover {
+    color: rgb(195, 202, 64);
 }
 
 .sec1 {
@@ -111,7 +113,7 @@ article a:hover {
     grid-area: key2;
     margin: 12px 0px 24px 20px;
 
-    background-image: url(../img/keys.png);
+    background-image: url(../img/Keyboard2.png);
     background-size: cover;
     background-repeat: no-repeat;
 }
@@ -123,6 +125,27 @@ article a:hover {
     padding: 1rem;
 }
 
+.read {
+    background-color: rgb(222, 209, 212);
+    color: rgb(35, 23, 69);
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 15px 40px;
+    text-decoration: none;
+ }
+
+ .hover:hover a {
+    background-color: rgb(222, 209, 212);
+    transition: all 0.7s ease;
+}
+
+.hover:hover {
+    color:rgb(35, 23, 69);
+    background-color:  rgb(195, 202, 64);
+    transition: all 0.7s ease;
+}
+
 .sec2 {
     grid-area: sc2;
 
@@ -130,12 +153,13 @@ article a:hover {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
+
     gap: 0px 2rem;
 }
 
 .card {
     background: rgb(222, 209, 212);
-    height: 95%;
+    height: 47%;
     width: 250px;
     margin: 10px;
     padding: 2px;
@@ -145,7 +169,7 @@ article a:hover {
     /* Layout */
     display: flex;
     flex-direction: column;
-    justify-content: space space-around;
+    justify-content: space-around;
 }
 
 .card h2{
@@ -166,7 +190,7 @@ article a:hover {
 }
 
 .card-image {
-    height: 200px;
+    height: 250px;
     background-size: cover;
     border-radius: 1rem 1rem 0 0;
 }
@@ -189,22 +213,117 @@ article a:hover {
 }
 
 .mouse-2 {
-    background-image: url(../img/Mouse1.png);
+    background-image: url(../img/Mouse2.jpeg);
 }
 
 .mouse-3 {
-    background-image: url(../img/Mouse1.png);
+    background-image: url(../img/Mouse3.jpg);
 }
 
 .mouse-4 {
     background-image: url(../img/Mouse1.png);
 }
 
-footer {
-    grid-area: ft;
+.contacts {
+    grid-area: foot;
     background-color: rgb(34, 29, 50);
+    font-size: 115%;
 
-    display: flex;
-    justify-content: space-around;
+    /* LAYOUT */
+    display: grid;
+    grid-template-columns: 8fr 12fr;
+    grid-template-areas:
+    "cult con";
 }
 
+.con {
+    grid-area: con;
+
+    /* LAYOUT :> */
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 40px;
+}
+
+.name {
+    grid-area: cult;
+    padding: 15px 20px;
+    font-size: 115%;
+}
+
+.contacts p{
+    padding: 7px;
+}
+
+
+
+
+/* Sida 2 */
+
+.wrapper {
+    /* Layout */
+        display: grid;
+        column-gap: 10px;
+        row-gap: 10px;
+        grid-template-columns: 80% 19%;
+        grid-template-rows: 12vh 90vh 22vh;
+        grid-template-areas: 
+        "head head"
+        "arti as"
+        "foot foot";     
+}
+
+
+.howTo {
+    grid-area: arti;
+    background-color: rgb(73, 47, 47);
+
+    /*LAYOUTS*/
+    display: grid;
+    grid-template-areas: 
+    "pic pic"
+    "step1 ex1"
+    "ex2 step2"
+    "step3 ex3";
+}
+.board {
+    grid-area: pic;
+    background-color: rgb(43, 12, 12);
+}
+.steps1 {
+    grid-area: step1;
+    background-color: red;
+}
+
+.exes1 {
+    grid-area: ex1;
+    background-color: rgb(0, 255, 81);
+}
+
+.steps2 {
+    grid-area: step2;
+    background-color: red;
+}
+
+.exes2 {
+    grid-area: ex2;
+    background-color: rgb(0, 255, 81);
+}
+
+
+.steps3 {
+    grid-area: step3;
+    background-color: red;
+}
+
+.exes3 {
+    grid-area: ex3;
+    background-color: rgb(0, 255, 81);
+}
+
+aside {
+    grid-area: as;
+    background-color: rgb(163, 47, 97);
+}
+
+/* Sida 2 ^^*/
