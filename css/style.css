@@ -43,7 +43,7 @@ a:hover {
 
 .navigation {
     grid-area: nav;
-    background-color:  rgb(34, 29, 50);
+    background-color: rgb(34, 29, 50);
     padding: 5px 7px;
 
         /* Layout */
@@ -54,7 +54,6 @@ a:hover {
 
 .mainChar {
     grid-area: article;
-    background-color: rgb(34, 29, 50);
     background-image: url(../img/EyeCatcher.png);
 
     /* Font */
@@ -79,6 +78,7 @@ a:hover {
 
 .mainChar a:hover {
     color: rgb(195, 202, 64);
+    transition: all 0.5s ease;
 }
 
 .sec1 {
@@ -136,13 +136,13 @@ a:hover {
  }
 
  .hover:hover a {
-    background-color: rgb(222, 209, 212);
+    background-color:  rgb(207, 212, 112);
     transition: all 0.7s ease;
 }
 
 .hover:hover {
     color:rgb(35, 23, 69);
-    background-color:  rgb(195, 202, 64);
+    background-color:  rgb(222, 209, 212);
     transition: all 0.7s ease;
 }
 
@@ -257,73 +257,116 @@ a:hover {
 
 
 
-
 /* Sida 2 */
 
 .wrapper {
     /* Layout */
         display: grid;
         column-gap: 10px;
-        row-gap: 10px;
+        row-gap: 20px;
         grid-template-columns: 80% 19%;
-        grid-template-rows: 12vh 90vh 22vh;
+        grid-template-rows: 12vh 10vh 170vh 22vh;
         grid-template-areas: 
         "head head"
+        "div as"
         "arti as"
         "foot foot";     
 }
 
+.board {
+    grid-area: div;
+    border-radius: 7px;
+    padding: 5px;
+    font-size: larger;
+
+    display: flex;
+    justify-content: center;
+}
 
 .howTo {
     grid-area: arti;
-    background-color: rgb(73, 47, 47);
-
+    background-color: rgb(41, 23, 69);
+    border-radius: 25px;
+    margin: 0px 30px;
+   
     /*LAYOUTS*/
     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    row-gap: 10px;
     grid-template-areas: 
-    "pic pic"
-    "step1 ex1"
-    "ex2 step2"
-    "step3 ex3";
+    "step1 ex1 ex1"
+    "ex2 ex2 step2"
+    "step3 ex3 ex3"
+    "done done done";
 }
-.board {
-    grid-area: pic;
-    background-color: rgb(43, 12, 12);
+
+.howTo a {
+    color: lightskyblue;
+    text-decoration: none;
 }
+
+.box {
+    padding: 8px;
+}
+
+.step{
+    margin: 5px 0px;
+    background-color: rgb(91, 67, 170);
+    border-radius: 25px;
+    padding: 15px;
+    font-size: 110%;
+}
+
 .steps1 {
     grid-area: step1;
-    background-color: red;
 }
 
 .exes1 {
     grid-area: ex1;
-    background-color: rgb(0, 255, 81);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-size: 75%;
+}
+
+.sizes {
+    height: 300px;
+    width: 600px;
 }
 
 .steps2 {
     grid-area: step2;
-    background-color: red;
 }
 
 .exes2 {
     grid-area: ex2;
-    background-color: rgb(0, 255, 81);
+    background-image: url(../img/Switch.jpg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
 }
-
 
 .steps3 {
     grid-area: step3;
-    background-color: red;
 }
 
 .exes3 {
     grid-area: ex3;
-    background-color: rgb(0, 255, 81);
+    background-image: url(../img/CustomKeys.jpg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.done {
+    grid-area: done;
 }
 
 aside {
     grid-area: as;
-    background-color: rgb(163, 47, 97);
+    background-color: rgb(34, 29, 50);
 }
 
 /* Sida 2 ^^*/
