@@ -18,7 +18,7 @@ a:hover {
         display: grid;
         column-gap: 10px;
         row-gap: 10px;
-        grid-template-rows: 12vh 60vh 90vh 130vh 22vh;
+        grid-template-rows: 14vh 60vh 90vh 130vh 22vh;
         grid-template-areas: 
         "head head"
         "article article"
@@ -103,6 +103,7 @@ a:hover {
 
 .text1{
     grid-area: text1;
+    color: rgb(204, 203, 207);
     background-color: rgb(91, 67, 170);
     margin: 30px 15px 1rem 0px;
     padding: 1rem;
@@ -120,6 +121,7 @@ a:hover {
 
 .text2{
     grid-area: text2;
+    color: rgb(204, 203, 207);
     background-color: rgb(91, 67, 170);
     margin: 10px 15px 20px 0px;
     padding: 1rem;
@@ -136,7 +138,8 @@ a:hover {
  }
 
  .hover:hover a {
-    background-color:  rgb(207, 212, 112);
+    background-color: rgb(35, 23, 69);
+    color: rgb(222, 209, 212);
     transition: all 0.7s ease;
 }
 
@@ -265,12 +268,19 @@ a:hover {
         column-gap: 10px;
         row-gap: 20px;
         grid-template-columns: 80% 19%;
-        grid-template-rows: 12vh 10vh 170vh 22vh;
+        grid-template-rows: 14vh 10vh 200vh 22vh;
         grid-template-areas: 
         "head head"
         "div as"
         "arti as"
         "foot foot";     
+}
+
+
+.board span {
+    display: inline-block;
+    white-space: nowrap;
+    color:  rgb(117, 87, 218);
 }
 
 .board {
@@ -281,6 +291,7 @@ a:hover {
 
     display: flex;
     justify-content: center;
+
 }
 
 .howTo {
@@ -292,7 +303,7 @@ a:hover {
     /*LAYOUTS*/
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-rows: 2fr 2fr 2fr 1fr;
     row-gap: 10px;
     grid-template-areas: 
     "step1 ex1 ex1"
@@ -315,7 +326,8 @@ a:hover {
     background-color: rgb(91, 67, 170);
     border-radius: 25px;
     padding: 15px;
-    font-size: 110%;
+    font-size: 120%;
+    color: rgb(204, 203, 207);
 }
 
 .steps1 {
@@ -362,11 +374,50 @@ a:hover {
 
 .done {
     grid-area: done;
+    border-radius: 60px 60px 0 0;
+    background-color: rgb(203, 198, 211);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.done a {
+    font-size: 150%;
+    background-color: rgb(35, 23, 69);
+    color: rgb(255, 255, 255);
+    padding: 40px 60px;
+    display: block;
+    text-align: center;
+    margin: 20px 40px;
+    text-decoration: none;
+}
+
+.done a:hover {
+    background-color:  rgb(40, 75, 120);
+    transition: all 0.2s;
 }
 
 aside {
     grid-area: as;
     background-color: rgb(34, 29, 50);
+    font-size: 120%;
+    padding: 5px 20px;
+}
+
+aside ul {
+    padding: 5px 20px;
+}
+
+aside a {
+    color:#7654c7;
+    text-decoration: none;
+}
+
+aside a:hover {
+    color:rgb(195, 0, 255);
+    text-decoration: underline;
+    font-size: larger;
 }
 
 /* Sida 2 ^^*/
