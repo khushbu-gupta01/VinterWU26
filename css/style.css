@@ -147,6 +147,7 @@ a:hover {
     background-color: rgb(91, 67, 170);
     margin: 10px 15px 20px 0px;
     padding: 1rem;
+
 }
 
 .read {
@@ -157,7 +158,7 @@ a:hover {
     text-align: center;
     margin: 15px 40px;
     text-decoration: none;
-    text-shadow: none;
+    font-size: 110%;
  }
 
  .hover:hover a {
@@ -510,6 +511,10 @@ aside a:hover {
 
 .section4 {
     grid-area: sect4;
+}
+
+.easierRead {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 /* Sida 3 ^^*/
