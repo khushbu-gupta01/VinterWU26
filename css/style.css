@@ -129,7 +129,6 @@ a:hover {
     background-color: rgb(91, 67, 170);
     margin: 30px 15px 1rem 0px;
     padding: 1rem;
-
 }
 
 
@@ -158,6 +157,7 @@ a:hover {
     text-align: center;
     margin: 15px 40px;
     text-decoration: none;
+    text-shadow: none;
  }
 
  .hover:hover a {
